@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Himanshu Sharma - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+<header class="header">
+  <div class="logo">Himanshu Sharma</div>
+  <i id="menu-icon" class='bx bx-menu'></i>
+  <nav class="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<section id="home" class="home">
+  <div class="home-content">
+    <h3>Hello, I'm Himanshu Sharma</h3>
+    <h1><span class="typed-role"></span></h1>
+    <p>Passionate about Web Development, Backend APIs in Java, and modern MERN stack applications.</p>
+    <div class="social-media">
+      <a href="https://www.linkedin.com/in/himanshu-sharma-61bb6b29a/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+      <a href="https://github.com/himanshuu-sharma" target="_blank"><i class='bx bxl-github'></i></a>
+      <a href="https://www.instagram.com/himanxhuu_thakur__________/" target="_blank"><i class='bx bxl-instagram'></i></a>
+    </div>
+  </div>
+  <div class="home-img">
+    <img src="himan.jpg" alt="Himanshu Sharma">
+  </div>
+</section>
+<section id="about" class="about">
+  <div class="about-img">
+    <img src="himan.jpg" alt="Himanshu Sharma">
+  </div>
+  <div class="about-content">
+    <h2 class="heading">About <span>Me</span></h2>
+    <h3>Web Developer & Java Enthusiast</h3>
+    <p>I am passionate about building scalable web applications using MERN stack, creating backend APIs in Java, and solving problems with Data Structures & Algorithms.</p>
+  </div>
+</section>
+<section id="skills" class="skills">
+  <h2 class="heading">My <span>Skills</span></h2>
+  <div class="skills-grid">
+  </div>
+</section>
+<section id="projects" class="portfolio">
+  <h2 class="heading">Projects</h2>
+  <div class="projects-row">
+    <div class="project-circle" data-project="ecom"><img src="proj-ecom.jpg" alt="E-commerce"><div class="proj-overlay"><h4>E-commerce</h4><p>React+Node+MongoDB</p></div></div>
+    <div class="project-circle" data-project="weather"><img src="proj-weather.jpg" alt="Weather App"><div class="proj-overlay"><h4>Weather API</h4><p>OpenWeatherMap API</p></div></div>
+    <div class="project-circle" data-project="airbnb"><img src="proj-airbnb.jpg" alt="Airbnb"><div class="proj-overlay"><h4>Airbnb Clone</h4><p>React UI & backend</p></div></div>
+    <div class="project-circle" data-project="javaapi"><img src="proj-java.jpg" alt="Java APIs"><div class="proj-overlay"><h4>Java APIs</h4><p>Backend APIs & DSA</p></div></div>
+  </div>
+</section>
+<div class="modal" id="projectModal" aria-hidden="true">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose">&times;</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<section id="contact" class="contact">
+  <h2 class="heading">Contact <span>Me</span></h2>
+  <form>
+    <div class="input-row">
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+    </div>
+    <textarea placeholder="Your Message"></textarea>
+    <a class="btn" href="#">Send Message</a>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2025 Himanshu Sharma. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
